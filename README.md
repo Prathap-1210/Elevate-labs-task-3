@@ -37,15 +37,24 @@ Missing title or author returns `400 Bad Request`; updating or deleting an ID th
 
 ## Testing
 
-Tested with Postman using 21 book records. GET returned the books, POST created *The Hobbit* as ID 22, PUT updated ID 22 to *The Lord of the Rings*, DELETE returned 204 for ID 22, and a final GET showed the original 21 books. Screenshots are in [`screenshots/`](screenshots/).
+Tested with Postman using 21 book records. GET returned the books, POST created *The Hobbit* as ID 22, PUT updated it to *The Lord of the Rings*, and DELETE removed it.
 
-| Screenshot | What it shows |
-| --- | --- |
-| [01-get-books.webp](screenshots/01-get-books.webp) | GET `/books` with the initial records |
-| [02-post-book.webp](screenshots/02-post-book.webp) | POST `/books`, 201 Created |
-| [03-put-book.webp](screenshots/03-put-book.webp) | PUT `/books/22`, 200 OK |
-| [04-delete-book.webp](screenshots/04-delete-book.webp) | DELETE `/books/22`, 204 No Content |
-| [05-final-get.webp](screenshots/05-final-get.webp) | GET `/books` after deletion |
+## Screenshots
+
+### GET — View books
+![GET books](screenshots/01-get-books.webp)
+
+### POST — Add a book
+![POST book](screenshots/02-post-book.webp)
+
+### PUT — Update a book
+![PUT book](screenshots/03-put-book.webp)
+
+### DELETE — Remove a book
+![DELETE book](screenshots/04-delete-book.webp)
+
+### Final GET — Confirm deletion
+![Final GET](screenshots/05-final-get.webp)
 
 ## Repository files
 
